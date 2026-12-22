@@ -2,14 +2,14 @@ class Zirv < Formula
   desc "Dynamic CLI tool to streamline tasks and boost productivity"
   homepage "https://github.com/Glubiz/zirv-cli"
   license "MIT"
-  version "4.80.1"
+  version "4.80.2"
 
   if OS.mac?
-    url "https://github.com/Glubiz/zirv-cli/releases/download/v4.80.1/zirv-4.80.1-macos.tar.gz"
-    sha256 "d7842eaedd16171717b2589ca5110c8f0698afd98ff031c1ce4e37f4b9e07d4c"
+    url "https://github.com/Glubiz/zirv-cli/releases/download/v4.80.2/zirv-4.80.2-macos.tar.gz"
+    sha256 "c80a01c1b90fde827f239b571bed8d294af4186cecc3d926422d28d82e130dcd"
   elsif OS.linux?
-    url "https://github.com/Glubiz/zirv-cli/releases/download/v4.80.1/zirv-4.80.1-linux.tar.gz"
-    sha256 "62dad1c4f5b9e36963d693877ed582afa436e758f859d9c9b40462ea748b1da3"
+    url "https://github.com/Glubiz/zirv-cli/releases/download/v4.80.2/zirv-4.80.2-linux.tar.gz"
+    sha256 "9d001f5ea068991128762ccbb03dc86545d609c94197976ef77cb7526a4613d4"
   end
 
   def install
